@@ -291,6 +291,34 @@ body[data-mode="dark"] .float-btn{color:var(--accent);}
 .hero-portrait img{display:block; width:100%; height:auto; aspect-ratio:560/414; object-fit:cover;}
 .hero-emoji{display:none;}
 @media(max-width:640px){ .hero-portrait{width:104px;} }
+
+/* ===== The Snag Tag fixes 2026-12-16: calmer, lighter, easier to read ===== */
+body{font-size:16px}
+.check-title{font-size:15.5px}
+.detail-value,.tip-text{font-size:15px;line-height:1.6}
+.measurement-box{font-size:13.5px}
+.zone-header-text p{font-size:14.5px}
+.legend-item{font-size:12.5px}
+.detail-label,.check-num,.check-risk{font-size:11px}
+.modal-body{font-size:15px}
+.zone-tab{font-size:14px}
+.btn{font-size:14px}
+.module-card .m-age{font-size:12.5px}
+.zone-disclaimer{font-size:12.5px}
+body[data-mode="light"] .topbar{background:var(--surface);color:var(--ink);border-bottom:1px solid var(--line)}
+body[data-mode="light"] .topbar :where(.topbar-tagline){color:var(--ink-soft)}
+body[data-mode="light"] .tool-btn{background:var(--tile);border-color:var(--line);color:var(--ink)}
+body[data-mode="light"] .progress-pill span{color:var(--ink)}
+body[data-mode="light"] .hero{background:linear-gradient(180deg,var(--surface) 0%,var(--bg) 100%)}
+body[data-mode="light"] .hero :where([class^="hero-"],[class*=" hero-"]){color:var(--ink-mid)}
+body[data-mode="light"] .hero-title{color:var(--ink)}
+body[data-mode="light"] .hero-badge{color:var(--accent-dark)}
+body[data-mode="light"] .footer{background:var(--surface-2);color:var(--ink-soft)}
+body[data-mode="light"] .footer strong{color:var(--ink)}
+#btn-seller{display:none}
+body.seller-on #btn-seller{display:inline-block}
+@media(max-width:600px){.float-nav{right:10px;bottom:14px}.float-nav .float-btn:not(:first-child){display:none}.float-btn{width:38px;height:38px;font-size:16px}}
+#tst-safe .box .big{font-size:17px;font-weight:700;text-transform:none;letter-spacing:0;line-height:1.4}
 </style>
 </head>
 <body data-mode="light">
@@ -348,7 +376,7 @@ body[data-mode="dark"] .float-btn{color:var(--accent);}
 
 <!-- SEARCH -->
 <div class="search-wrap">
-  <input class="search-box" type="text" id="search-input" placeholder="Search checks… e.g. smoke alarm, gas shutoff, lock rekey, stair gate, mold, landlord, insurance…">
+  <input class="search-box" type="text" id="search-input" placeholder="Search checks… e.g. smoke alarm, gas shutoff, lock rekey, stair gate, mould, landlord, insurance…">
 </div>
 
 <!-- ZONE TABS -->
@@ -394,7 +422,7 @@ body[data-mode="dark"] .float-btn{color:var(--accent);}
 <footer class="footer">
   <strong>SafeLife</strong> · New Home Move-In Audit Module · PRO Edition<br>
   Created by a NEBOSH &amp; OSHA trained HSE professional · "To all moms by a mom"<br>
-  Evidence base: smoke and carbon monoxide alarm standards such as EN 14604 and BS EN 50291 or regional equivalents · WHO guidance on damp, mold and indoor radon · general public health guidance on lead paint and asbestos-era building materials in older housing<br>
+  Evidence base: smoke and carbon monoxide alarm standards such as EN 14604 and BS EN 50291 or regional equivalents · WHO guidance on damp, mould and indoor radon · general public health guidance on lead paint and asbestos-era building materials in older housing<br>
   <span style="color:rgba(255,255,255,.35);" data-i18n="disclaimer">This checklist is educational general home safety guidance to help families build safe habits when moving into a new home, whether owned or rented. It is not a professional structural, electrical, gas, or legal inspection. If you have concerns about your new home's structure, wiring, gas systems, or a specific tenancy question, please consult a qualified professional or your local regulations.</span>
 </footer>
 
@@ -462,7 +490,7 @@ const QR_IMAGE   = '';   // paste your QR code as a data URL: 'data:image/png;ba
 // I18N - interface language pack (English-only release; check content in English, verified guidance)
 // ═══════════════════════════════════════════
 const I18N = {
-en:{name:'English',manual:'Manual',cheat:'Cheat Sheet',printPdf:'Print / PDF',save:'Save',load:'Load',theme:'Theme',checksDone:'checks done',heroTitle:'New Home Move-In Audit',heroSub:'84 practical safety checks across 6 zones · Helping families build safe, confident habits from day one in their new home - owned or rented',bz1:'Safety Systems',bz2:'Structural &amp; Environmental',bz3:'Utilities &amp; Electrical',bz4:'Security &amp; Access',bz5:'Room-by-Room Setup',bz6:'Move-In Record &amp; Rental',overallProgress:'Overall Progress',ofWord:'of',z1:'Whole-Home Safety Systems Check',z2:'Structural &amp; Environmental Hazards',z3:'Utilities, Water &amp; Electrical Safety',z4:'Security &amp; Access Safety',z5:'Room-by-Room Family Safety Setup',z6:'Documentation, Move-In Record &amp; Rental Considerations',zd1:'14 checks: smoke and carbon monoxide alarm placement and testing, fire extinguisher access, emergency exit routes, electrical panel and shutoff locations, and a fire escape plan built for your new layout.',zd2:'14 checks: checking for prior water damage, damp and mold, general public-health awareness of lead paint and asbestos-era materials in older homes, radon awareness, pest entry signs, and staircase and railing condition.',zd3:'14 checks: outlet testing including GFCI/RCD-equivalent protection near water, water heater temperature, water quality, ventilation and extractor fans, and basic appliance and wiring safety checks.',zd4:'14 checks: rekeying locks on move-in, window lock function, garage and outdoor access points, exterior lighting, and garden and yard hazards such as pools, sheds and tools.',zd5:'14 checks: adapting childproofing to the new floor plan, stair gates, balcony and railing gaps, window fall-prevention, and furniture and appliance anchoring for the new space.',zd6:'14 checks: a photographic and written move-in record, understanding how safety-maintenance responsibilities are typically split between tenants and landlords, reviewing insurance, and recording emergency provider details. Rental and tenancy law varies by location - this section is general safety guidance, not legal advice; for a specific tenant or landlord question, consult your local regulations or a qualified professional.',critical:'Critical',high:'High',medium:'Medium',low:'Low',legendCritical:'Critical = immediate action',legendHigh:'High = urgent attention',noResults:'No checks match your search. Try different keywords.',searchPh:'Search checks… e.g. smoke alarm, gas shutoff, lock rekey, stair gate, mold, landlord, insurance…',who:'Who',what:'What',where:'Where',why:'Why',how:'How',standards:'Standards &amp; Measurements',example:'Real-World Example',quickTip:'Quick Win',markAll:'Mark All Complete',unmarkAll:'Unmark All',expandAll:'Expand All',collapseAll:'Collapse All',celebrate:'All 84 checks complete - you\'ve built strong, confident safety habits for your new home right from the start. Print your checklist as a keepsake of your move-in day.',collTitle:'The SafeLife Collection',collSub:'One safety system for every stage of life. Every module below is a complete, standalone 84-check system - available separately, or as the full bundle.',owned:'✓ Current Module',addon:'Available Separately',disclaimer:'This checklist is educational general home safety guidance to help families build safe habits when moving into a new home, whether owned or rented. It is not a professional structural, electrical, gas, or legal inspection. If you have concerns about your new home\'s structure, wiring, gas systems, or a specific tenancy question, please consult a qualified professional or your local regulations.',manualTitle:'User Manual',cheatTitle:'Emergency Cheat Sheet',printTitle:'Print or Save as PDF',printHint:'Choose what to print. To save as a PDF instead of printing on paper, choose "Save as PDF" as the printer in the print dialog.',printZone:'Current zone only',printCheat2:'Cheat sheet',printAll:'Full checklist (all 84)',printCheat:'🖨️ Print cheat sheet',langNote:'Safety check content is written in English (verified international guidance). Interface labels switch language.',saved:'Progress saved',loaded:'Progress loaded',cheatContacts:'My emergency contacts',cheatHint:'Make it yours: edit any name or number, add or delete rows. Everything saves automatically on this device and prints on your cheat sheet.',addContact:'+ Add contact',myNotes:'My notes',notesPh:'Landlord or property manager details, utility account numbers, locksmith, insurer, key move-in dates, shutoff locations, useful notes…',rules:'The 10 golden rules',keyNums:'Key measurements at a glance',delRow:'Remove',notCovered:'Topic not covered in this module? Check the cheat sheet, ask a qualified professional, or request it via your SafeLife store page - new checks arrive in free updates.',printNote:'All checks are automatically expanded to full detail when printing - no need to open them first.',mn1:'Newborn',mn2:'Infant',mn3:'Toddler',mn4:'Preschooler',mn5:'School-Age',mn6:'Teenager',mn7:'Young Adult',mn8:'Adult',mn9:'Middle-Aged Adult',mn10:'Active Seniors',mn11:'Advanced Age',mn12:'90+ and Longevity',
+en:{name:'English',manual:'Manual',cheat:'Cheat Sheet',printPdf:'Print / PDF',save:'Save',load:'Load',theme:'Theme',checksDone:'checks done',heroTitle:'New Home Move-In Audit',heroSub:'84 practical safety checks across 6 zones · Helping families build safe, confident habits from day one in their new home - owned or rented',bz1:'Safety Systems',bz2:'Structural &amp; Environmental',bz3:'Utilities &amp; Electrical',bz4:'Security &amp; Access',bz5:'Room-by-Room Setup',bz6:'Move-In Record &amp; Rental',overallProgress:'Overall Progress',ofWord:'of',z1:'Whole-Home Safety Systems Check',z2:'Structural &amp; Environmental Hazards',z3:'Utilities, Water &amp; Electrical Safety',z4:'Security &amp; Access Safety',z5:'Room-by-Room Family Safety Setup',z6:'Documentation, Move-In Record &amp; Rental Considerations',zd1:'14 checks: smoke and carbon monoxide alarm placement and testing, fire extinguisher access, emergency exit routes, electrical panel and shutoff locations, and a fire escape plan built for your new layout.',zd2:'14 checks: checking for prior water damage, damp and mould, general public-health awareness of lead paint and asbestos-era materials in older homes, radon awareness, pest entry signs, and staircase and railing condition.',zd3:'14 checks: outlet testing including GFCI/RCD-equivalent protection near water, water heater temperature, water quality, ventilation and extractor fans, and basic appliance and wiring safety checks.',zd4:'14 checks: rekeying locks on move-in, window lock function, garage and outdoor access points, exterior lighting, and garden and yard hazards such as pools, sheds and tools.',zd5:'14 checks: adapting childproofing to the new floor plan, stair gates, balcony and railing gaps, window fall-prevention, and furniture and appliance anchoring for the new space.',zd6:'14 checks: a photographic and written move-in record, understanding how safety-maintenance responsibilities are typically split between tenants and landlords, reviewing insurance, and recording emergency provider details. Rental and tenancy law varies by location - this section is general safety guidance, not legal advice; for a specific tenant or landlord question, consult your local regulations or a qualified professional.',critical:'Critical',high:'High',medium:'Medium',low:'Low',legendCritical:'Critical = immediate action',legendHigh:'High = urgent attention',noResults:'No checks match your search. Try different keywords.',searchPh:'Search checks… e.g. smoke alarm, gas shutoff, lock rekey, stair gate, mould, landlord, insurance…',who:'Who',what:'What',where:'Where',why:'Why',how:'How',standards:'Standards &amp; Measurements',example:'Real-World Example',quickTip:'Quick Win',markAll:'Mark All Complete',unmarkAll:'Unmark All',expandAll:'Expand All',collapseAll:'Collapse All',celebrate:'All 84 checks complete - you\'ve built strong, confident safety habits for your new home right from the start. Print your checklist as a keepsake of your move-in day.',collTitle:'The SafeLife Collection',collSub:'One safety system for every stage of life. Every module below is a complete, standalone 84-check system - available separately.',owned:'✓ Current Module',addon:'Available Separately',disclaimer:'This checklist is educational general home safety guidance to help families build safe habits when moving into a new home, whether owned or rented. It is not a professional structural, electrical, gas, or legal inspection. If you have concerns about your new home\'s structure, wiring, gas systems, or a specific tenancy question, please consult a qualified professional or your local regulations.',manualTitle:'User Manual',cheatTitle:'Emergency Cheat Sheet',printTitle:'Print or Save as PDF',printHint:'Choose what to print. To save as a PDF instead of printing on paper, choose "Save as PDF" as the printer in the print dialog.',printZone:'Current zone only',printCheat2:'Cheat sheet',printAll:'Full checklist (all 84)',printCheat:'🖨️ Print cheat sheet',langNote:'Safety check content is written in English (verified international guidance). Interface labels switch language.',saved:'Progress saved',loaded:'Progress loaded',cheatContacts:'My emergency contacts',cheatHint:'Make it yours: edit any name or number, add or delete rows. Everything saves automatically on this device and prints on your cheat sheet.',addContact:'+ Add contact',myNotes:'My notes',notesPh:'Landlord or property manager details, utility account numbers, locksmith, insurer, key move-in dates, shutoff locations, useful notes…',rules:'The 10 golden rules',keyNums:'Key measurements at a glance',delRow:'Remove',notCovered:'Topic not covered in this module? Check the cheat sheet, ask a qualified professional, or request it via your SafeLife store page - new checks arrive in free updates.',printNote:'All checks are automatically expanded to full detail when printing - no need to open them first.',mn1:'Newborn',mn2:'Infant',mn3:'Toddler',mn4:'Preschooler',mn5:'School-Age',mn6:'Teenager',mn7:'Young Adult',mn8:'Adult',mn9:'Middle-Aged Adult',mn10:'Active Seniors',mn11:'Advanced Age',mn12:'90+ and Longevity',
 manualBody:'<h4>🚀 Getting started</h4><p>84 checks in 6 zones. Tap any check to see Who / What / Where / Why / How, exact measurements and standards, a real-world example and a quick-win tip.</p><h4>✅ Progress</h4><p>Tick the box to complete a check - bars and counters update instantly. Each zone has Mark All / Unmark All and Expand / Collapse All buttons, and the floating ↑ ↓ arrows jump between checks.</p><h4>🔍 Search &amp; filters</h4><p>The search box filters all 84 checks live across every zone. Tap a risk pill (Critical / High / Medium / Low) to filter by risk level; tap again to clear.</p><h4>🎨 Personalise</h4><p>Pick a colour theme and light or dark mode - remembered on this device. Make the cheat sheet yours: add your own emergency numbers and notes.</p><h4>🏠 A note on moving in</h4><p>Moving into a new home - owned or rented - is an exciting fresh start, and this checklist exists to help your family build good safety habits from day one, not to make you anxious about your new home. Work through the zones at your own pace during the first weeks. Zone 6 also includes general guidance for renters on how safety-maintenance responsibility is commonly split between tenants and landlords - this is general information only, not legal advice, since rental law varies by location.</p><h4>💾 Save &amp; 🖨️ Print</h4><p>Progress saves automatically on this device as you go. To move your progress to another device or keep a backup, tap 💾 Save - this downloads a small file. On the new device (or after clearing your browser), open the same checklist, tap 📂 Load, and choose that file to restore your progress exactly where you left off. Keep the file somewhere safe, like your email or a notes app. Print the full checklist, one zone, or your personalised cheat sheet - all checks expand automatically when printing. Choose "Save as PDF" in the print dialog to create a PDF.</p>'}
 };
 
@@ -661,27 +689,27 @@ const ZONES = [
   },
   {
     id: 2, name: 'Structural & Environmental Hazards', icon: '🔍',
-    desc: '14 checks: checking for prior water damage, damp and mold, general public-health awareness of lead paint and asbestos-era materials in older homes, radon awareness, pest entry signs, and staircase and railing condition.',
+    desc: '14 checks: checking for prior water damage, damp and mould, general public-health awareness of lead paint and asbestos-era materials in older homes, radon awareness, pest entry signs, and staircase and railing condition.',
     checks: [
       { id:'nh15', num:'NH15', risk:'high', title:'Checking for Signs of Prior Water Damage or Active Leaks',
         who:'The household inspecting the new home',
         what:'Water stains, warped flooring, or musty smells overlooked as cosmetic rather than checked as possible signs of past or ongoing leaks',
         where:'Ceilings, walls, under sinks, and around windows throughout the home',
-        why:'Undetected water damage can indicate an ongoing leak, hidden mold, or a structural issue that is far easier to address early than after it has spread',
+        why:'Undetected water damage can indicate an ongoing leak, hidden mould, or a structural issue that is far easier to address early than after it has spread',
         how:'Walk through every room checking ceilings, walls, and under sinks for staining, warping, bubbling paint, or musty smells, and follow up on anything unusual before storing belongings in that area',
         measurement:'Recognised home inspection and damp guidance identifies visible staining, warping, or musty odour as indicators warranting further investigation.',
         example:'A family notices a faint water stain on a ceiling below a bathroom and checks with the previous occupants or a professional before assuming it is old and resolved.',
         tip:'Check during or shortly after rain if possible - active leaks are often easier to spot when conditions actually test them.' },
 
-      { id:'nh16', num:'NH16', risk:'high', title:'Checking for Visible Mold or Damp Before Unpacking',
+      { id:'nh16', num:'NH16', risk:'high', title:'Checking for Visible Mould or Damp Before Unpacking',
         who:'The household unpacking belongings into the new home',
-        what:'Storing belongings, especially in cupboards, basements, or bathrooms, without first checking for visible mold or damp',
+        what:'Storing belongings, especially in cupboards, basements, or bathrooms, without first checking for visible mould or damp',
         where:'Bathrooms, basements/cellars, closets, and any poorly ventilated area',
-        why:'Mold exposure is a recognised indoor air quality concern, and unpacking belongings into an affected space can spread the problem and affect the household\'s health',
-        how:'Check poorly ventilated areas for visible mold, damp patches, or a persistent musty smell before storing belongings there, and address any findings before use',
-        measurement:'WHO guidance on indoor air quality identifies damp and mold as a recognised health concern requiring prompt attention when found in a home.',
-        example:'A family checks inside every closet and under the bathroom sink before unpacking and finds a small patch of mold behind a washing machine, addressing it before storing towels nearby.',
-        tip:'A musty smell is often noticeable before mold is visible - treat it as worth investigating rather than dismissing it as an old-building smell.' },
+        why:'Mould exposure is a recognised indoor air quality concern, and unpacking belongings into an affected space can spread the problem and affect the household\'s health',
+        how:'Check poorly ventilated areas for visible mould, damp patches, or a persistent musty smell before storing belongings there, and address any findings before use',
+        measurement:'WHO guidance on indoor air quality identifies damp and mould as a recognised health concern requiring prompt attention when found in a home.',
+        example:'A family checks inside every closet and under the bathroom sink before unpacking and finds a small patch of mould behind a washing machine, addressing it before storing towels nearby.',
+        tip:'A musty smell is often noticeable before mould is visible - treat it as worth investigating rather than dismissing it as an old-building smell.' },
 
       { id:'nh17', num:'NH17', risk:'medium', title:'Understanding General Public-Health Guidance on Lead Paint in Older Homes',
         who:'Households moving into a home built before more recent lead-paint regulations were introduced in many regions',
@@ -767,9 +795,9 @@ const ZONES = [
         who:'The household using bathrooms and the kitchen daily',
         what:'Bathroom or kitchen extractor fans that are missing, not working, or rarely used',
         where:'Bathrooms and kitchen',
-        why:'Poor ventilation in high-moisture areas is a leading contributor to condensation and mold, and this is one of the most preventable causes of ongoing damp problems',
+        why:'Poor ventilation in high-moisture areas is a leading contributor to condensation and mould, and this is one of the most preventable causes of ongoing damp problems',
         how:'Test that bathroom and kitchen extractor fans work, and build a habit of using them during and after showers, baths, and cooking',
-        measurement:'Recognised guidance on damp and indoor air quality identifies effective ventilation in high-moisture areas as a primary control against condensation-related mold.',
+        measurement:'Recognised guidance on damp and indoor air quality identifies effective ventilation in high-moisture areas as a primary control against condensation-related mould.',
         example:'A family tests the bathroom extractor fan on move-in day and finds it is not connected properly, arranging a repair before their first week of regular showers.',
         tip:'Make running the extractor fan an automatic habit tied to showering or cooking, rather than something to remember separately.' },
 
@@ -1481,7 +1509,7 @@ function renderAll(){
     const bExpand = document.createElement('button'); bExpand.className='btn btn-outline'; bExpand.textContent=t('expandAll');
     const bCollapse = document.createElement('button'); bCollapse.className='btn btn-outline'; bCollapse.textContent=t('collapseAll');
     const bUnmark = document.createElement('button'); bUnmark.className='btn btn-outline'; bUnmark.textContent=t('unmarkAll');
-    const bMark = document.createElement('button'); bMark.className='btn btn-primary'; bMark.textContent=t('markAll');
+    const bMark = document.createElement('button'); bMark.className='btn btn-primary'; bMark.textContent=t('markAll');bMark.hidden=true;
     actions.append(bExpand,bCollapse,bUnmark,bMark);
     panel.appendChild(actions);
     const list = document.createElement('div');
@@ -1722,7 +1750,7 @@ const GOLDEN_RULES = [
   'Photograph every room\'s condition on move-in day, before unpacking changes how the space looks',
   'Anchor tall furniture and appliances to the wall before children explore the new layout',
   'Install stair gates and window restrictors before, not after, the first time a child is left unsupervised in a new room',
-  'Check for signs of prior water damage, damp, or mold before deciding where to store belongings',
+  'Check for signs of prior water damage, damp, or mould before deciding where to store belongings',
   'Test GFCI/RCD-equivalent protection near every water source in the home',
   'Understand the general safety-maintenance split between tenant and landlord responsibilities if renting, and keep records of anything reported',
   'Build a written emergency contact and shutoff-location sheet and keep it accessible to every household member from day one'
@@ -2079,5 +2107,6 @@ window.TST_SAFE={id:'86adkn4b',accent:'#4A7A88',backup:function(){document.getEl
 </script>
 <!-- ===== end Data Safety Notice ===== -->
 
+<script>/* Snag Tag 2026-12-16: seller tools only with #seller in the link */try{if(location.hash==='#seller')document.body.classList.add('seller-on')}catch(e){}</script>
 </body>
 </html>
